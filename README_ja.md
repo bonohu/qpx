@@ -3,6 +3,16 @@
 Quest for Pathways with eXpression (QPX) は、Jupyter notebook で WikiPathways のパスウェイと選択したノードの属性テーブルを表示するツールです。
 Jupyter notebook 環境で `qpx.ipynb` を開いて利用します。
 
+## Coffea arabica のカフェイン合成デモ
+
+`demo/coffea-arabica-caffeine` ブランチでは、Jupyter Lab で [`demo_caffeine.ipynb`](demo_caffeine.ipynb) を開き、上から順にセルを実行してください。GPML の選択欄で `WP5586.gpml` を選ぶと、遺伝子・転写産物の TPM と代謝物テーブルをノード選択に連動させて表示できます。
+
+最後のセルは、選択した遺伝子の転写産物について、発現ヒートマップに `data/C_arabica_parental_origin.tsv` の親由来判定と Δbitscore（canephora − eugenioides）を付けます。選択を変えたら、このセルを再実行してください。未選択時は親由来テーブルに含まれる5遺伝子を表示します。HTML版に追加ライブラリのインストールは不要です。
+
+可視化関数は [`caffeine_heatmap.py`](caffeine_heatmap.py) にあり、ノートブックから `import` して利用します。関数を変更する場合は、この Python ファイルを編集してください。
+
+Docker イメージは Intel / Apple Silicon それぞれのネイティブ構成でビルドします。Apple Silicon 上で旧 Intel 専用イメージを使い、最初のセルが `[*]` のままになる場合は、[更新する場合](#更新する場合)の手順で再ビルドしてください。
+
 ## 使い方
 
 ### 画面表示後のミニマムな使い方

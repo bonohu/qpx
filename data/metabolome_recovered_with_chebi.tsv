@@ -1,0 +1,533 @@
+Compound ID	Compound name	PubChem CID	xref_id	relative_area_A	relative_area_B
+C_0053	"1,2,3,4-Tetrahydroisoquinoline"	7046		1.3E-05	1.3E-05
+A_0094	"1,2,3-Propanetricarboxylic acid"	14925		NaN	1.6E-05
+N_0080	"1,2-Dipalmitoyl-glycero-3-phosphoglycerol"			9.7E-06	1.3E-05
+P_0085	1-Hexadecyl-2-acetyl-glycero-3-phosphocholine	108156		2.5E-04	2.4E-04
+C_0057	1-Methylnicotinamide	457		2.6E-05	2.2E-05
+P_0081	1-Myristoyl-glycero-3-phosphocholine	460604		8.1E-05	7.9E-05
+P_0083	1-Oleoyl-glycero-3-phosphocholine-1			4.1E-03	3.6E-03
+P_0084	1-Oleoyl-glycero-3-phosphocholine-2			8.6E-04	8.2E-04
+P_0082	1-Palmitoyl-glycero-3-phosphocholine	460602		1.1E-02	1.1E-02
+P_0086	1-Stearoyl-glycero-3-phosphocholine	497299		1.7E-03	1.6E-03
+P_0045	"11β-Hydroxyandrost-4-ene-3,17-dione"	94141		1.1E-03	5.6E-04
+P_0056	11β-Prostaglandin E2	5283061		3E-04	2.1E-04
+P_0056	15-Keto-prostaglandin F2α	5280887		3E-04	2.1E-04
+P_0056	Prostaglandin D2	448457		3E-04	2.1E-04
+P_0056	Prostaglandin E2	5280360		3E-04	2.1E-04
+P_0048	"13,14-Dihydro-15-keto-prostaglandin A2"	5283042		8.1E-04	1.2E-03
+P_0048	Prostaglandin A2-2	5280880		8.1E-04	1.2E-03
+P_0048	Prostaglandin B2	5280881		8.1E-04	1.2E-03
+P_0048	Prostaglandin J2-2	5280884		8.1E-04	1.2E-03
+P_0048	Δ12-Prostaglandin J2	5280885		8.1E-04	1.2E-03
+P_0055	"13,14-Dihydro-15-keto-prostaglandin D2"	5283036		2.2E-05	4.3E-05
+P_0049	"15-Deoxy-Δ12,14-prostaglandin J2"	5311211		9.7E-05	5.4E-05
+N_0037	15-Keto-prostaglandin E2-1	5280719		5E-05	3.4E-05
+N_0040	15-Keto-prostaglandin E2-2	5280719		2.7E-06	3.1E-06
+P_0043	19-Hydroxyandrostenedione	252379		3.7E-04	3.9E-04
+C_0020	"2,5-Dimethylpyrazine"	31252		1.3E-04	1.4E-04
+P_0064	2-Arachidonoylglycerol	5282280		1.9E-05	1.9E-05
+A_0063	2-Deoxyribonic acid	11528367		5.4E-04	5.7E-04
+A_0030	2-Ethylhydracrylic acid	188979		1.3E-04	1.1E-04
+A_0030	β-Hydroxyisovaleric acid	69362		1.3E-04	1.1E-04
+A_0020	2-Furoic acid	6919		6.9E-04	5.6E-04
+A_0044	2-Hydroxy-4-methylvaleric acid	439960		7.6E-05	6.8E-05
+A_0044	2-Hydroxy-3-methylvaleric acid	164623		7.6E-05	6.8E-05
+A_0075	2-Hydroxyadipic acid	193530		2.9E-05	1.8E-05
+A_0017	2-Hydroxybutyric acid	440864		4.9E-04	3.5E-04
+A_0060	2-Hydroxyglutaric acid	43		1.9E-03	2.1E-03
+N_0021	2-Hydroxyhexadecanoic acid	92836		7.4E-06	8E-06
+N_0031	2-Hydroxyoctadecanoic acid	69417		5.9E-06	7E-06
+A_0011	2-Hydroxypyridine	8871		1.5E-04	1.5E-04
+A_0097	2-Isopropylmalic acid	5280523		NaN	1.5E-05
+C_0155	2-O-α-D-Galactopyranosyl-1-deoxynojirimycin	73038179		4.9E-06	NaN
+A_0071	2-Oxoadipic acid	71		9.7E-05	5.9E-05
+A_0014	2-Oxobutyric acid	58		3.1E-04	3.4E-04
+A_0056	2-Oxoglutaric acid	51		2.6E-04	2.7E-04
+A_0026	2-Oxoisovaleric acid	49		1.2E-04	1.2E-04
+P_0078	24-Methylenecycloartanol	94204		2.4E-05	3.1E-05
+A_0157	3'-AMP	41211		6.9E-06	1E-05
+A_0149	3'-UMP	101543		1.4E-05	1.3E-05
+N_0073	"3,4-Dicaffeoylquinic acid"	6474309		1.2E-02	1.4E-02
+A_0103	"3,4-Dihydroxymandelic acid_-H2O"	85782		4.3E-05	4.2E-05
+A_0084	"3,4-Dihydroxyphenylacetic acid"	547		1.6E-05	1.7E-05
+A_0087	"3,4-Dihydroxyphenylglycol"	91528		1.2E-04	9E-05
+P_0059	"3,5,7,4'-Tetramethoxyflavone"	631095		4E-05	NaN
+N_0072	"3,5-Dicaffeoylquinic acid"	6474310		1.3E-02	1.5E-02
+N_0072	"4,5-Dicaffeoylquinic acid"	5281780		1.3E-02	1.5E-02
+A_0118	3-(4-Hydroxy-3-methoxyphenyl)propionic acid	14340		3.2E-05	3.2E-05
+A_0021	3-Acetylacrylic acid	5281015		7.8E-05	7.5E-05
+A_0089	3-Dehydroshikimic acid	439774		2.3E-05	1.9E-05
+A_0134	3-Deoxy-D-manno-2-octulosonic acid	10857507		1.8E-04	1.3E-04
+N_0044	3-Feruloylquinic acid-1	10133609		1.1E-03	1.1E-03
+N_0047	3-Feruloylquinic acid-2	10133609		5.2E-03	5.6E-03
+A_0032	3-Hydroxy-2-methyl-4-pyrone	8369		6.2E-05	4.5E-05
+A_0074	3-Hydroxy-3-methylglutaric acid	1662		9.6E-06	NaN
+A_0016	3-Hydroxybutyric acid	441		4.9E-05	4.8E-05
+C_0124	3-Hydroxykynurenine	11811		1E-05	9.9E-06
+A_0052	3-Hydroxypicolinic acid	13401		5.8E-05	3.9E-05
+A_0009	3-Hydroxypropionic acid	68152		6.4E-04	5.7E-04
+N_0009	3-Hydroxytetradecanoic acid	16064		3.8E-06	4.1E-06
+A_0105	3-Methoxy-4-hydroxyphenylethyleneglycol-1	10805		7.9E-05	6.4E-05
+A_0104	3-Methoxy-4-hydroxyphenylethyleneglycol-2	10805		4.1E-05	4.1E-05
+C_0097	3-Methoxytyramine	1669		6.4E-05	5.8E-05
+C_0097	Phenylephrine	6041		6.4E-05	5.8E-05
+C_0097	Synephrine	854067		6.4E-05	5.8E-05
+A_0067	3-Methylcrotonylglycine	169485		2.7E-05	1.5E-05
+A_0067	N-Acetylproline-1	66141		2.7E-05	1.5E-05
+A_0106	3-Phosphoglyceric acid	439183		1.1E-05	NaN
+A_0055	4-Acetamidobutanoic acid	18189		3.4E-05	3.5E-05
+A_0055	N-Propionylalanine	321155		3.4E-05	3.5E-05
+C_0081	4-Aminosalicylic acid	4649		2.2E-05	3.5E-05
+P_0038	"4-Androstene-3,17-dione"	6128		5.5E-05	7.1E-05
+C_0084	4-Deoxypyridoxine	6094		6.1E-05	5.8E-05
+N_0045	4-Feruloylquinic acid-1	10177048		1E-03	8.9E-04
+N_0045	5-Feruloylquinic acid-1	9799386		1E-03	8.9E-04
+N_0046	4-Feruloylquinic acid-2	10177048		6.3E-04	5.9E-04
+N_0046	5-Feruloylquinic acid-2	9799386		6.3E-04	5.9E-04
+A_0054	4-Hydroxycyclohexylcarboxylic acid	151138		1.9E-05	1.4E-05
+A_0048	4-Hydroxyphenylacetaldehyde	440113		6.2E-04	6.4E-04
+A_0040	4-Methyl-2-oxovaleric acid	70		3.8E-04	3.9E-04
+A_0040	3-Methyl-2-oxovaleric acid	47		3.8E-04	3.9E-04
+C_0065	4-Methyl-5-thiazoleethanol	1136		2.9E-05	2.7E-05
+C_0005	4-Methylpyrazole	3406		6.3E-05	5.6E-05
+A_0025	4-Oxovaleric acid	11579		3.9E-04	2.9E-04
+A_0102	4-Pyridoxic acid	6723		3.7E-05	4.6E-05
+C_0042	4-Trimethylammoniobutanal	133		1.3E-05	2.9E-05
+P_0024	"5,6-Didehydro-7,8-dihydrokawain"	160673		1.1E-04	9.6E-05
+C_0075	"5,6-Dihydroxyindole"	114683		5.8E-06	7E-06
+C_0071	"5,6-Dimethylbenzimidazole"	675		3.5E-05	3.3E-05
+P_0037	"5,7-Dimethoxyflavone"	88881		NaN	4.6E-05
+C_0040	"5-Amino-3,4-dihydro-2H-pyrrole-2-carboxylic acid"	13894665		3E-05	4.3E-05
+A_0112	5-Hydroxyindoleacetic acid	1826		7E-06	1.5E-05
+C_0123	5-Hydroxytryptophan	439280		9.4E-06	1.3E-05
+P_0016	5-Methoxyindoleacetic acid-1	18986		1.6E-04	NaN
+P_0015	5-Methoxyindoleacetic acid-2	18986		1.4E-03	1.5E-03
+C_0037	5-Methylcytosine	65040		3E-05	3.2E-05
+A_0031	5-Methylfuran-2-carboxylic acid-1	74710		5.4E-05	5E-05
+A_0033	5-Methylfuran-2-carboxylic acid-2	74710		6.9E-05	7.4E-05
+A_0035	5-Oxo-2-tetrahydrofurancarboxylic acid	251524		5.9E-04	4.4E-04
+A_0038	5-Oxohexanoic acid-1	18407		7.1E-05	6E-05
+A_0039	5-Oxohexanoic acid-2	18407		8.4E-05	7.1E-05
+A_0039	4-Oxohexanoic acid	3799774		8.4E-05	7.1E-05
+A_0034	5-Oxoproline	7405		4.7E-03	6.2E-03
+A_0090	6-(Acetylamino)hexanoic acid	2005		3.2E-05	2.5E-05
+A_0090	Isovalerylalanine	129285		3.2E-05	2.5E-05
+A_0090	N-Acetylleucine	70912		3.2E-05	2.5E-05
+A_0090	N-Acetylisoleucine	7036275		3.2E-05	2.5E-05
+C_0099	6-Hydroxydopamine	4624		3.1E-05	4.1E-05
+C_0099	Noradrenaline	439260		3.1E-05	4.1E-05
+P_0027	6-Hydroxymelatonin	1864		1.3E-04	2.7E-04
+A_0142	6-Phosphogluconic acid	91493		2.2E-05	2E-05
+P_0035	6-Shogaol	5281794		7.6E-04	9.2E-04
+P_0011	"7,8-Dihydroxycoumarin-1"	5280569		1.4E-03	1E-03
+P_0012	"7,8-Dihydroxycoumarin-2"	5280569		2.5E-03	1.9E-03
+P_0006	7-Hydroxycoumarin-1	5281426		7.3E-03	6.5E-03
+P_0008	7-Hydroxycoumarin-2	5281426		1.3E-03	1E-03
+P_0007	7-Hydroxycoumarin-3	5281426		1.4E-02	1.2E-02
+C_0055	Acetanilide	904		5.6E-05	4.5E-05
+C_0015	Acetoacetamide	80077		9.3E-05	9.8E-05
+C_0068	Acetylcholine	187		4E-04	3.1E-04
+P_0066	Acylcarnitine(15:0)			2.1E-05	NaN
+P_0072	Acylcarnitine(16:1)			1.2E-05	NaN
+P_0074	Acylcarnitine(17:0)			NaN	5.1E-06
+C_0054	Adenine	190		6.5E-04	6.9E-04
+C_0140	Adenosine	60961		7.2E-04	8.3E-04
+A_0057	Adipic acid	196		4.1E-05	NaN
+A_0057	2-Methylglutaric acid	12046		4.1E-05	NaN
+C_0111	Adrenaline	5816		2.3E-05	2.8E-05
+P_0050	AEA(18:3)			1.1E-05	1.5E-05
+P_0060	AEA(20:3)			6.2E-05	6.5E-05
+C_0112	Ala-Pro			6.4E-05	7.5E-05
+C_0112	Pro-Ala			6.4E-05	7.5E-05
+C_0138	Albendazole	2082		1.3E-05	2.1E-05
+N_0056	Allocholic acid	160636		NaN	1.4E-06
+N_0056	Hyocholic acid	92805		NaN	1.4E-06
+C_0178	Allose	439507		2.9E-06	1.8E-06
+C_0014	Aniline	6115		3.4E-05	NaN
+N_0059	Apigenin 7-glucoside	5280704		1.4E-05	NaN
+N_0058	Apigenin 8-glucoside-1	0		1.7E-05	1.3E-05
+N_0058	Genistin-1	5281377		1.7E-05	1.3E-05
+N_0060	Apigenin 8-glucoside-2	0		5.4E-05	4.3E-05
+N_0060	Genistin-2	5281377		5.4E-05	4.3E-05
+A_0080	Arabinonic acid-1	6602426		6.3E-05	9E-05
+A_0079	Arabinonic acid-2	6602426		8.1E-05	1.1E-04
+C_0170	Arabinose	439195		6.9E-05	9.3E-05
+C_0171	Arabitol+Xylitol	94154		7.8E-05	3.6E-05
+N_0035	Arachidic acid	10467		9.9E-06	9.8E-06
+N_0032	Arachidonic acid	444899		1.1E-05	3.5E-06
+C_0102	Arg	6322		9.3E-06	3.4E-05
+A_0154	Ascorbate 2-glucoside	54693473		2.3E-04	1.9E-04
+A_0095	Ascorbic acid	54670067		2.4E-05	2.7E-05
+A_0095	Isoascorbic acid	54675810		2.4E-05	2.7E-05
+C_0049	Asn	236		NaN	1.9E-05
+C_0136	Asn-Glu			8.4E-06	1.2E-05
+C_0051	Asp	424		8.6E-05	1.6E-04
+A_0110	Azelaic acid	2266		1.8E-05	1.2E-05
+N_0083	Bacoside A3	91827005		9.7E-06	NaN
+N_0017	Baicalein	5281605		1.7E-05	1.7E-05
+N_0042	Behenic acid	8215		1.1E-05	9.5E-06
+C_0028	Benzimidazole	5798		6.1E-06	NaN
+C_0027	Betaine	247		1.5E-03	8.3E-04
+C_0088	Betonicine	164642		7.1E-05	6.2E-05
+N_0036	Bilobalide	73581		7.3E-05	5.2E-05
+P_0025	Biotin	171548		1.2E-03	1E-03
+A_0007	Butyric acid	264		7.3E-05	6E-05
+A_0007	Isobutyric acid	6590		7.3E-05	6E-05
+A_0100	Caffeic acid	689043		1E-04	9.7E-05
+N_0002	Caffeic acid-1	689043		4.7E-03	4.9E-03
+N_0001	Caffeic acid-2	689043		2.8E-04	2.1E-04
+C_0113	Caffeine	2519	CHEBI:27732	1.7E-01	1.6E-01
+P_0065	Campesterol	173183		3.1E-05	5.1E-05
+C_0089	Carnitine	85		4.3E-05	2.5E-05
+P_0041	Catechin	9064		4.4E-04	4.3E-04
+A_0146	cCMP	19236		3.7E-05	3.9E-05
+A_0146	"2',3'-cCMP"	68934		3.7E-05	3.9E-05
+C_0187	Cellobiose+Maltose	439178		1.5E-03	1.5E-03
+C_0195	Cellotriose+Maltotriose	5287993		6.6E-06	4.8E-06
+N_0053	Chenodeoxycholic acid	10133		1.9E-06	NaN
+N_0043	Chlorogenic acid	1794427		3.2E-03	2.9E-03
+N_0067	Cholic acid 7-sulfate-1	459070		2.4E-06	NaN
+N_0068	Cholic acid 7-sulfate-2	459070		4.6E-06	4.1E-06
+C_0018	Choline	305		1.3E-02	1.3E-02
+A_0153	cIMP	19069		7E-06	7.3E-06
+C_0156	Ciprofloxacin	2764		6.9E-06	6.7E-06
+N_0034	cis-11-Eicosenoic acid	5282768		8.1E-06	5.3E-06
+N_0033	"cis-8,11,14-Eicosatrienoic acid"	5280581		4.8E-06	2.2E-06
+A_0091	cis-Aconitic acid	643757		1.2E-04	1.3E-04
+A_0036	Citraconic acid	643798		5.5E-03	5.5E-03
+A_0059	Citramalic acid	1081		1.1E-04	1E-04
+A_0114	Citric acid	311		4.9E-02	5.8E-02
+P_0091	Coenzyme Q10	5281915		2.3E-05	NaN
+A_0005	Crotonic acid	637090		5.9E-05	3.8E-05
+C_0067	Crotonic acid betaine	5280649		1.7E-05	1.4E-05
+P_0061	Curcumin-1	969516		2.1E-05	1.8E-05
+P_0062	Curcumin-2	969516		NaN	2.3E-05
+P_0018	Cyclo(-Leu-Pro)-1	7074739		3.8E-02	2.5E-02
+P_0017	Cyclo(-Leu-Pro)-2	7074739		3E-02	2.3E-02
+P_0026	Cyclo(-Phe-Pro)	443440		1.8E-03	1.6E-03
+C_0003	Cysteamine	6058		1.4E-05	NaN
+C_0131	Cytidine	6175		4.5E-04	4.4E-04
+C_0022	Cytosine	597		1.7E-04	1.6E-04
+N_0011	Daidzein-1	5281708		2.8E-06	2E-06
+N_0010	Daidzein-2	5281708		7.3E-06	NaN
+N_0027	Datiscetin	5281610		4E-05	4.2E-05
+P_0033	Dehydroisoandrosterone	5881		1.9E-04	2.9E-04
+N_0048	Dehydroisoandrosterone 3-sulfate	12594		NaN	4E-06
+P_0014	Dehydrozingerone	5354238		7E-04	5.2E-04
+N_0052	Deoxycholic acid	222528		1.2E-06	NaN
+C_0162	Deoxyribose	5460005		1.5E-05	1.4E-05
+P_0019	Dethiobiotin	643		9.8E-05	1.1E-04
+C_0012	Dimethylaminoethanol	7902		3.6E-04	2.7E-04
+C_0159	Diprotin A	94701		NaN	5.5E-06
+C_0064	Ectoine	126041		2.1E-05	NaN
+P_0067	Eleutheroside B-1	5316860		1.6E-04	1.4E-04
+P_0068	Eleutheroside B-2	5316860		3.8E-04	2.8E-04
+P_0089	Eleutheroside E	71312557		5E-05	5.5E-05
+P_0040	Epicatechin	72276		1.4E-04	1.1E-04
+P_0046	Epigallocatechin	72277		1.7E-04	1.5E-04
+P_0070	Ergocalciferol	5280793		NaN	1.6E-05
+N_0077	Eriocitrin	83489		2.3E-05	3.2E-05
+N_0078	Eriodictyol 7-neohesperidoside	114627		1.6E-05	1.6E-05
+N_0029	Eriodictyol-1	440735		2.3E-05	1E-05
+N_0030	Eriodictyol-2	440735		1.1E-04	1E-04
+C_0165	Erythritol	222285		1.4E-04	5E-05
+A_0121	Erythrose 4-phosphate	122357		2.8E-05	3E-05
+A_0128	Ethyl glucuronide	18392195		1E-04	1.2E-04
+N_0066	Etiocholan-3α-ol-17-one glucuronide	443078		8.2E-06	9.5E-06
+N_0005	Fatty acid(14:3)			3.3E-06	NaN
+P_0023	Flavanone	10251		4.1E-05	NaN
+P_0032	Formononetin	5280378		3.7E-05	NaN
+C_0176	Fructose	5984		6.2E-05	1E-04
+C_0166	Fucose	17106		2.8E-06	2.7E-06
+A_0024	Fumaric acid	444972		1.1E-03	7E-04
+A_0037	Fumaric acid monomethyl ester	5369209		1.6E-05	NaN
+C_0183	Galactose	6036		1.7E-04	2.1E-04
+N_0014	Galangin	5281616		1.1E-05	1.2E-05
+N_0050	Geniposidic acid	443354		3.3E-05	8.2E-05
+N_0016	Genistein-1	5280961		1.4E-05	7.6E-06
+N_0015	Genistein-2	5280961		2E-05	1.1E-05
+N_0057	Ginkgolide B	65243		4.4E-05	4.4E-05
+N_0062	Ginkgolide C	24721502		4.5E-05	4.8E-05
+C_0143	Gln-Met			8.8E-06	7.7E-06
+C_0073	Glu	611		3.9E-05	5.7E-05
+A_0126	Glucaric acid	33037		3.7E-05	6.2E-05
+A_0117	Gluconic acid	10690		1.5E-04	2.2E-04
+C_0182	Glucose	5793		3.4E-06	8.1E-06
+P_0090	Glucosylceramide(d18:1/24:1)			3.4E-05	4.3E-05
+A_0096	Glucurone	92283		4.6E-05	6E-05
+A_0043	Glutaric acid	743		3.3E-04	2.6E-04
+A_0043	Methylsuccinic acid	6950476		3.3E-04	2.6E-04
+C_0129	Gly-Tyr			1.4E-05	1E-05
+A_0018	Glyceric acid	439194		2.5E-03	1.8E-03
+C_0013	Glycerol	753		3.5E-04	6.8E-04
+A_0088	Glycerol 3-phosphate	439162		1.7E-05	1.8E-05
+C_0135	Glycerophosphocholine	439285		2.3E-03	3.1E-03
+P_0079	Glycitin	187808		2.3E-04	2.1E-04
+N_0063	Glycochenodeoxycholic acid	12544		3.6E-06	NaN
+N_0065	Glycocholic acid	10140		6.1E-06	NaN
+N_0064	Glycodeoxycholic acid	3035026		3.7E-06	NaN
+A_0003	Glycolic acid	757		1.6E-02	1.3E-02
+N_0061	Glycolithocholic acid	115245		1.2E-05	3.2E-06
+C_0078	Guanine	764		8.2E-05	5.6E-05
+C_0147	Guanosine	6802		4.3E-05	5.8E-05
+C_0117	Hercynine	440727		1.1E-04	1.4E-04
+A_0027	Hexanoic acid	8892		2.4E-05	2.2E-05
+A_0027	4-Methylpentanoic acid	12587		2.4E-05	2.2E-05
+A_0099	Hippuric acid	464		1.8E-05	1.9E-05
+C_0093	Hordenine	68313		6.9E-05	6.1E-05
+N_0003	Hydroxytyrosol	82755		1.2E-04	1.1E-04
+N_0055	Hyodeoxycholic acid	5283820		1.3E-06	NaN
+C_0056	Hypoxanthine	790		6.3E-05	4E-05
+C_0039	Imidazole-4-acetic acid	96215		1.1E-05	6.8E-06
+C_0086	Imidazolelactic acid	793		8.6E-06	7.1E-06
+A_0045	Iminodiacetic acid	8897		2.7E-05	4.5E-05
+P_0002	Indole-3-carboxaldehyde-1	10256		1.2E-03	1.6E-03
+P_0001	Indole-3-carboxaldehyde-2	10256		9.8E-05	1.2E-04
+A_0108	Indoleacrylic acid	5375048		1.4E-05	9.6E-06
+C_0141	Inosine	6021		2E-05	2E-05
+A_0113	Isocitric acid	1198		1.3E-04	9.6E-05
+A_0116	Isoferulic acid	736186		5.5E-04	4.5E-04
+P_0022	Isofraxidin	5318565		2.9E-04	2.1E-04
+P_0030	Isoliquiritigenin	638278		4.8E-05	7E-05
+N_0051	Isolithocholic acid	164853		2.5E-06	NaN
+C_0193	Isomaltose	439193		8E-04	8.1E-04
+C_0033	Isonicotinamide	15074		1E-04	9.8E-05
+C_0033	Nicotinamide	936		1E-04	9.8E-05
+A_0015	Isovaleric acid	10430		9.1E-04	7.4E-04
+A_0015	DL-2-Methylbutyric acid	8314		9.1E-04	7.4E-04
+A_0070	Isovalerylglycine-2	546304		1.1E-05	1.1E-05
+A_0070	N-Valerylglycine-2	4737557		1.1E-05	1.1E-05
+A_0070	2-Methylbutyrylglycine-2	193872		1.1E-05	1.1E-05
+P_0013	Kynurenic acid	3845		5.2E-05	NaN
+A_0008	Lactic acid	612		8.4E-03	7E-03
+N_0004	Lauric acid	3893		3.2E-06	3.4E-06
+C_0148	Leu-Tyr			8.3E-05	6.6E-05
+C_0148	Ile-Tyr			8.3E-05	6.6E-05
+N_0049	Lignoceric acid	11197		3E-06	3.6E-06
+N_0024	Linoleic acid	5280450		1.7E-04	2.1E-04
+N_0023	Linolenic acid	5280934		3.4E-06	3.7E-06
+N_0023	γ-Linolenic acid	5280933		3.4E-06	3.7E-06
+P_0051	Linoleyl ethanolamide	5283446		7.5E-04	1.5E-03
+C_0120	Lipoamide	863		1.7E-05	NaN
+P_0031	Liquiritigenin	114829		2.8E-04	3.2E-04
+P_0077	LPC(12:0)			1E-05	NaN
+P_0088	LPC(24:0)	24779481		2.9E-04	3.3E-04
+N_0028	Luteolin	5280445		7.7E-05	6.2E-05
+C_0072	Lys	866		NaN	7E-06
+A_0051	m-Hydroxybenzoic acid-1	7420		8.2E-05	6.3E-05
+A_0049	m-Hydroxybenzoic acid-2	7420		1.3E-04	1.4E-04
+A_0049	p-Hydroxybenzoic acid	135		1.3E-04	1.4E-04
+A_0022	Maleamic acid	5280451		1.8E-05	1.7E-05
+A_0023	Maleic acid	444266		3.1E-03	2.5E-03
+A_0046	Malic acid	525		3.5E-02	2.7E-02
+A_0161	Maltobionic acid-1	3036723		2.6E-05	2.5E-05
+A_0162	Maltobionic acid-2	3036723		5.7E-05	4.4E-05
+C_0181	Mannitol+Sorbitol	6251		1.8E-03	1.2E-03
+A_0004	Mesaconic acid_-CO2	638129		1.3E-04	1.3E-04
+C_0082	Mesalamine	4075		3.2E-04	3.7E-04
+C_0134	Met-Thr			1.7E-05	1.7E-05
+C_0157	Met-Trp			1.5E-05	2E-05
+C_0116	Metanephrine	21100		5.7E-05	5.5E-05
+C_0096	Metaraminol	5906		2.9E-05	3.5E-05
+C_0090	Methionine sulfoxide	158980		7.4E-06	6.3E-06
+C_0121	Methoxamine	6082		4.9E-05	5.1E-05
+P_0044	Methoxyestradiol	66414		1.4E-04	1.8E-04
+A_0122	Methylcitric acid	515		1.6E-05	1.3E-05
+C_0044	Mevalolactone	5325923		3E-04	2.5E-04
+A_0042	Monoethyl malonic acid	70615		3.2E-04	3.1E-04
+N_0082	Monoglucosyl hesperidin-1			2.4E-05	1.2E-05
+N_0081	Monoglucosyl hesperidin-2			8.1E-06	7.5E-06
+A_0058	Monomethyl glutaric acid	73917		1.2E-04	1E-04
+C_0007	Morpholine	8083		NaN	2.6E-05
+C_0007	Ethylacetimidate	65066		NaN	2.6E-05
+A_0125	Mucic acid	3037582		3E-05	3.9E-05
+C_0192	myo-Inositol	892		7.7E-03	4.9E-03
+A_0137	myo-Inositol 2-phosphate	160886		2.5E-04	2E-04
+A_0139	myo-Inositol 3-phosphate	440194		9E-05	7.1E-05
+A_0139	myo-Inositol 1-phosphate	107737		9E-05	7.1E-05
+N_0006	Myristic acid	11005		6.5E-06	6.5E-06
+C_0189	"N,N',N''-Triacetylchitotriose"	123774		2.8E-07	5.9E-07
+A_0041	N-Acetylalanine	88064		2.1E-04	1.8E-04
+A_0093	N-Acetylaspartic acid	65065		4.3E-04	4.2E-04
+C_0174	N-Acetylglucosamine	439174		1.1E-05	1E-05
+A_0111	N-Acetylglutamic acid	70914		2.3E-05	2.7E-05
+A_0109	N-Acetylglutamine	25561		1.6E-05	1.8E-05
+A_0028	N-Acetylglycine	10972		2E-05	1.6E-05
+C_0115	N-Acetylhistidine	75619		1.1E-05	1.3E-05
+C_0175	N-Acetylmannosamine	439281		2.8E-06	1.9E-06
+A_0123	N-Acetylphenylalanine	74839		6.1E-05	5.3E-05
+A_0123	Phenylpropionylglycine	152323		6.1E-05	5.3E-05
+A_0066	N-Acetylproline-2	66141		2.4E-05	1.6E-05
+C_0074	N-Acetylserine	65249		5.7E-05	5.8E-05
+P_0020	N-Acetylserotonin-1	903		7.4E-05	1E-04
+P_0021	N-Acetylserotonin-2	903		1.3E-04	NaN
+A_0073	N-Acetylthreonine	152204		2.5E-05	2.7E-05
+A_0135	N-Acetyltryptophan	439917		3.8E-05	4.1E-05
+P_0028	N-Acetyltyrosine ethyl ester-1	13289		1.5E-04	1.7E-04
+P_0029	N-Acetyltyrosine ethyl ester-2	13289		3.1E-04	3E-04
+A_0069	N-Acetylvaline	66789		1.2E-05	8.3E-06
+A_0069	Isovalerylglycine-1	546304		1.2E-05	8.3E-06
+A_0069	N-Valerylglycine-1	4737557		1.2E-05	8.3E-06
+A_0069	2-Methylbutyrylglycine-1	193872		1.2E-05	8.3E-06
+A_0053	N-Ethylmaleimide_+H2O	4362		2.1E-04	1.8E-04
+A_0072	N-Formylaspartic acid	88052		3.2E-04	3.6E-04
+C_0052	N-Lactoylethanolamine	95457		8.7E-05	NaN
+A_0133	N-Lactoylphenylalanine	11075454		2.4E-05	2.3E-05
+C_0079	N-Methylanthranilic acid	67069		4.4E-05	3.8E-05
+C_0041	N-Methylproline	557		1.2E-04	9.3E-05
+C_0150	N1-Methylguanosine	96373		6.7E-06	5.9E-06
+C_0077	N6-Methyladenine	67955		9.8E-05	9.6E-05
+C_0146	N6-Methyladenosine	1869		2.6E-05	3.4E-05
+N_0076	Naringenin 7-neohesperidoside	4441		1.7E-05	1.2E-05
+N_0018	Naringenin-1	439246		1.2E-05	1.2E-05
+N_0019	Naringenin-2	439246		1.7E-05	2.1E-05
+N_0020	Naringenin-3	439246		7.1E-06	1.2E-05
+N_0075	Narirutin	442431		1.1E-05	1.7E-05
+C_0035	Nicotinic acid	938		1.7E-03	1.3E-03
+C_0091	Normetanephrine_-H2O	688100		4.5E-05	4.6E-05
+A_0050	o-Hydroxybenzoic acid	338		3.2E-05	2.2E-05
+A_0127	O-Succinylhomoserine	439406		1.8E-05	1.2E-05
+C_0083	Octopamine	440266		8.4E-05	1E-04
+C_0083	Dopamine	681		8.4E-05	1E-04
+P_0036	Oleamide	5283387		1.5E-03	3.9E-03
+N_0025	Oleic acid	445639		6.5E-05	6.5E-05
+P_0052	Oleoyl ethanolamide	5283454		3.3E-04	4.8E-04
+N_0074	Oleuropein	5281544		NaN	2.1E-05
+C_0050	Ornithine	389		1.1E-05	1.1E-05
+P_0003	p-Anisic acid-1	7478		5.7E-05	NaN
+P_0005	p-Anisic acid-2	7478		2.1E-04	5.9E-05
+P_0004	p-Anisic acid-3	7478		1.1E-04	NaN
+A_0144	p-Cresol glucuronide	154035		8.3E-05	8.5E-05
+A_0082	p-Hydroxymandelic acid	328		1.9E-05	1.7E-05
+A_0082	Homogentisic acid	780		1.9E-05	1.7E-05
+A_0124	p-Hydroxyphenylacetylglycine	440732		2.6E-05	3.1E-05
+N_0013	Palmitic acid	985		2E-04	2.1E-04
+N_0012	Palmitoleic acid	445638		2.9E-06	NaN
+P_0073	Palmitoylcarnitine	11953816		2.9E-05	NaN
+P_0058	Palmitoylcholine	151731		9.7E-05	6.9E-05
+P_0042	Palmitoylethanolamide	4671		4.2E-04	5.5E-04
+C_0107	Paraxanthine	4687		5.3E-05	4.5E-05
+N_0007	Pentadecanoic acid	13849		3.2E-06	NaN
+P_0080	Peonidin 3-glucoside	14311152		2.8E-04	2.7E-04
+C_0154	Phe-Phe			9.7E-06	NaN
+C_0139	Phe-Thr			8E-06	9.2E-06
+C_0139	Thr-Phe			8E-06	9.2E-06
+A_0010	Phenol	996		1E-04	8.2E-05
+C_0059	Phenylethanolamine	1000		1.4E-04	1.5E-04
+A_0076	Phenylpyruvic acid	997		1.5E-05	2.3E-05
+A_0141	Phloretin	4788		4.1E-05	3.2E-05
+A_0065	Phosphoglycolic acid	529		8.2E-05	4.7E-05
+C_0110	Phosphorylcholine	1014		5.9E-05	5.5E-05
+A_0077	Phthalic acid	1017		1.8E-05	NaN
+A_0152	Phytic acid_divalent	890		8.4E-04	7.1E-04
+N_0008	Piceatannol	667639		1.7E-05	1.7E-05
+C_0034	Picolinamide	15070		5.7E-05	5.6E-05
+C_0036	Picolinic acid	1018		2.1E-04	2.3E-04
+P_0039	Piperanine	5320618		3.6E-05	NaN
+C_0006	Piperidine	8082		5.6E-05	6.3E-05
+A_0130	Porphobilinogen	1021		1.8E-04	1.8E-04
+C_0160	Prazosin	4893		3.7E-05	3.8E-05
+C_0025	Pro	614		3.9E-05	4.6E-05
+C_0133	Pro-Glu			8.3E-06	1.1E-05
+C_0133	Glu-Pro			8.3E-06	1.1E-05
+C_0101	Pro-Gly			3.5E-05	4.4E-05
+C_0101	Gly-Pro			3.5E-05	4.4E-05
+C_0126	Pro-Hyp	11902893		3.2E-05	4.1E-05
+C_0122	Pro-Pro			5.9E-05	6.6E-05
+A_0002	Propionic acid	1032		9E-04	6.6E-04
+N_0041	Prostaglandin A1	5281912		4.3E-06	6.4E-06
+N_0041	Prostaglandin B1	5280388		4.3E-06	6.4E-06
+P_0047	Prostaglandin A2-1	5280880		5.4E-04	7.4E-04
+P_0047	Prostaglandin J2-1	5280884		5.4E-04	7.4E-04
+N_0038	Prostaglandin D3-1	5282260		7.4E-06	8.2E-06
+N_0039	Prostaglandin D3-2	5282260		1.5E-05	1.3E-05
+A_0160	Prostaglandin E2	5280360		9.9E-05	1.4E-04
+A_0064	Protocatechuic acid	72		2.3E-04	1.6E-04
+A_0064	"2,3-Dihydroxybenzoic acid"	19		2.3E-04	1.6E-04
+C_0094	Pseudoephedrine	7028		1.1E-04	9.6E-05
+C_0168	Psicose	441036		1.7E-04	2.9E-04
+C_0004	Pyridine	1049		1.1E-03	9E-04
+C_0021	Pyridine-3-methanol	7510		1.2E-05	1.5E-05
+C_0095	Pyridoxal	1050		9.9E-05	7.4E-05
+C_0100	Pyridoxine	1054		4.2E-05	6.6E-05
+A_0098	Pyrophosphate	1023		2.8E-04	2.2E-04
+A_0019	Pyrrole-2-carboxylic acid	12473		1.3E-05	1.4E-05
+A_0006	Pyruvic acid	1060		1E-03	1.6E-03
+A_0115	Quinic acid	6508		4.9E-02	4.5E-02
+C_0194	Raffinose	439242		6.9E-05	3.7E-05
+C_0163	Rhamnose	25310		3.7E-05	3.4E-05
+A_0143	Rhein	10168		2E-05	1.4E-05
+P_0063	Riboflavin	493570		2.8E-04	2.6E-04
+C_0164	Ribose	5311110		6.8E-04	6.6E-04
+C_0106	Salsolinol	91588		6.2E-05	5.4E-05
+C_0128	Ser-Gln			6.6E-06	1.4E-05
+C_0128	Thr-Asn			6.6E-06	1.4E-05
+C_0104	Serotonin-1	5202		1.4E-05	1.8E-05
+C_0105	Serotonin-2	5202		1.1E-05	1.5E-05
+P_0057	Sesamin	72307		5.2E-05	3.4E-05
+A_0092	Shikimic acid	8742		2.5E-04	1.8E-04
+A_0129	Sinapic acid	637775		5.7E-05	3E-05
+P_0071	Sitosterol	222284		3.3E-04	4.9E-04
+C_0177	Sorbose	439192		9E-06	7.8E-06
+P_0054	Sphinganine(d20:0)			NaN	6.1E-06
+C_0066	Stachydrine	115244		1.1E-04	1.2E-04
+N_0026	Stearic acid	5281		1E-04	9.8E-05
+N_0022	Stearidonic acid	5312508		5.2E-06	NaN
+P_0053	Stearoyl ethanolamide	27902		1.5E-04	1.5E-04
+P_0069	Stigmasterol	5280794		3.1E-05	3E-05
+C_0137	Subaphylline	5281796		1.1E-05	1.1E-05
+C_0137	Phe-Val	5281796		1.1E-05	1.1E-05
+A_0029	Succinic acid	1110		6.4E-04	6.3E-04
+A_0013	Succinic semialdehyde	1112		1.1E-04	1.2E-04
+A_0068	Succinylacetone	5312		4.9E-05	2.7E-05
+C_0185	Sucrose	5988		8E-04	1.1E-03
+A_0170	Sucrose 6'-phosphate	439762		2.1E-05	2.8E-05
+A_0119	Syringic acid	10742		4.7E-05	3.8E-05
+C_0172	Tagatose	439312		1E-04	1.2E-04
+A_0062	Tartaric acid	444305		2.1E-05	2.2E-05
+N_0070	Tauro-α-muricholic acid-1	101657566		NaN	1.7E-06
+N_0070	Tauro-β-muricholic acid-1	168408		NaN	1.7E-06
+N_0070	Tauro-ω-muricholic acid-1	118703092		NaN	1.7E-06
+N_0071	Tauro-α-muricholic acid-2	101657566		1.1E-06	1.6E-06
+N_0071	Tauro-β-muricholic acid-2	168408		1.1E-06	1.6E-06
+N_0071	Tauro-ω-muricholic acid-2	118703092		1.1E-06	1.6E-06
+N_0069	Tauroursodeoxycholic acid	9848818		1.9E-06	NaN
+A_0078	Terephthalic acid	7489		3.3E-05	3E-05
+N_0079	Theaflavin-3-gallate	136825044		4.7E-06	NaN
+C_0108	Theobromine	5429	CHEBI:28946	2.4E-04	2.4E-04
+A_0047	Threonic acid	5460407		1.9E-04	2.5E-04
+A_0012	Tiglic acid	125468		1.5E-04	1.2E-04
+C_0158	Topiramic acid	5284627		7E-05	5.8E-05
+C_0087	Tranexamic acid	5526		3.1E-05	2.3E-05
+A_0061	trans-Cinnamic acid	444539		1.7E-05	1E-05
+C_0043	trans-Glutaconic acid	5280498		3E-04	2.7E-04
+C_0043	Itaconic acid	811		3E-04	2.7E-04
+C_0190	Trehalose	7427		1.7E-04	1.5E-04
+A_0171	Trehalose 6-phosphate	122336		6.9E-05	6.8E-05
+C_0062	Trigonelline	5570		7.3E-03	7.6E-03
+C_0001	Trimethylamine	1146		2.7E-04	2.1E-04
+P_0010	Tropic acid-1	10726		6.4E-04	5.5E-04
+P_0009	Tropic acid-2	10726		3.2E-04	3.5E-04
+C_0063	Tropine	8424		4.5E-05	4.9E-05
+C_0149	Tyr-Asp			1E-05	8.8E-06
+C_0144	Tyr-Pro			1.2E-05	1.4E-05
+C_0142	Tyr-Ser			1.1E-05	NaN
+C_0145	Tyr-Val			1.1E-05	1.4E-05
+C_0060	Tyramine	5610		5.3E-05	4.4E-05
+C_0114	Tyrosine methyl ester	70652		3.3E-04	3.3E-04
+C_0132	Uridine	6029		3.4E-04	3.2E-04
+C_0061	Urocanic acid	736715		3.7E-05	4E-05
+N_0054	Ursodeoxycholic acid	31401		2.2E-06	NaN
+C_0127	Val-Leu			NaN	4.2E-06
+C_0127	Leu-Val			NaN	4.2E-06
+C_0153	Val-Pro-Pro	9818200		4E-06	NaN
+A_0083	Vanillic acid	8468		8.8E-05	8.5E-05
+A_0120	Vanillylmandelic acid	1245		5.9E-05	4.9E-05
+A_0101	Veratric acid	7121		2.1E-04	1.8E-04
+C_0080	Xanthine	1188		6.6E-05	5.1E-05
+C_0169	Xylose	135191		3.7E-06	3.2E-06
+P_0087	Zeaxanthin	5280899		2.8E-04	2E-04
+P_0076	α-Tocopherol	14985		1E-04	9.5E-05
+C_0098	Î²-Carboline	64961		2.8E-05	3.4E-05
+P_0034	β-Estradiol	5757		1E-04	1.1E-04
+P_0075	γ-Tocopherol	92729		5.1E-04	5.7E-04

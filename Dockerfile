@@ -1,4 +1,5 @@
-FROM jupyter/base-notebook:x86_64-notebook-7.0.6
+# Use the host architecture to avoid emulated Jupyter kernel communication.
+FROM jupyter/base-notebook:notebook-7.0.6
 
 ARG TARGETPLATFORM
 
